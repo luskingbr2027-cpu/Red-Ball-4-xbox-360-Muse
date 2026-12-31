@@ -1,0 +1,5 @@
+# Manifesto XEX (xex-link). Mesmo Title ID da build 0.1.3.0 anterior
+# ("RB41"), para a Aurora reconhecer como o mesmo titulo.
+title_id = 0x52423431
+load_address = 0x82000000
+module_flags = ["TITLE"]
